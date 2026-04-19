@@ -9,7 +9,10 @@ Vous pouvez visualiser le test de l'application ici :
 
 
 
-https://github.com/user-attachments/assets/19b5bcb9-aa5f-49ee-9474-285e592d12cf
+
+
+https://github.com/user-attachments/assets/5134878e-d915-46e5-b304-e6bd345b8b05
+
 
 
 
